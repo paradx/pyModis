@@ -29,16 +29,10 @@ except:
 import sys
 
 HERE = os.path.abspath(os.path.dirname(__file__))
-if sys.version_info.major == 3:
-    with open(os.path.join(HERE, 'README.rst'), encoding='utf-8') as f:
-        README = f.read()
-    with open(os.path.join(HERE, 'pymodis', '__init__.py'), encoding='utf-8') as fp:
-        VERSION = re.search("__version__ = '([^']+)'", fp.read()).group(1)
-else:
-    with open(os.path.join(HERE, 'README.rst')) as f:
-        README = f.read()
-    with open(os.path.join(HERE, 'pymodis', '__init__.py')) as fp:
-        VERSION = re.search("__version__ = '([^']+)'", fp.read()).group(1)
+with open(os.path.join(HERE, 'README.rst'), encoding='utf-8') as f:
+    README = f.read()
+with open(os.path.join(HERE, 'pymodis', '__init__.py'), encoding='utf-8') as fp:
+    VERSION = re.search("__version__ = '([^']+)'", fp.read()).group(1)
 
 install_requires = ['numpy', 'requests']
 try:

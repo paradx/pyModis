@@ -16,4 +16,4 @@ try:
     from . import optparse_gui
 except:
     warnings.warn("WxPython missing, no GUI enabled", ImportWarning)
-__version__ = '2.4.1'
+__version__ = '2.4.2'
