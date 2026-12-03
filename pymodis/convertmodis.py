@@ -32,9 +32,6 @@ Functions:
 * :func:`checkMRTpath`
 
 """
-# python 2 and 3 compatibility
-from __future__ import print_function
-
 import os
 import sys
 

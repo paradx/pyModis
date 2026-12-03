@@ -37,7 +37,7 @@ It has several features:
 
 * Graphical User Interface for each script written in `wxPython`_ (pyModis >=  1.0)
 
-* it support Python 2 and Python 3 (pyModis >= 2.0)
+* it support Python 3 (pyModis >= 2.0)
 
 .. only:: latex
 

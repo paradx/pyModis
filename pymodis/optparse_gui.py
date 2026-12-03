@@ -19,10 +19,6 @@ Functions:
 
 '''
 
-# python 2 and 3 compatibility
-from builtins import dict
-
-
 import os
 import sys
 import optparse

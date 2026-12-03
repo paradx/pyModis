@@ -1,5 +1,5 @@
 #!/usr/bin/python
-# -*- coding: utf-8 -*-
+
 #  class to download modis data
 #
 #  (c) Copyright Luca Delucchi 2010-2016
@@ -40,7 +40,7 @@ else:
     with open(os.path.join(HERE, 'pymodis', '__init__.py')) as fp:
         VERSION = re.search("__version__ = '([^']+)'", fp.read()).group(1)
 
-install_requires = ['numpy', 'future', 'requests']
+install_requires = ['numpy', 'requests']
 try:
     # Support GDAL alternatives (eg. pygdal)
     from osgeo import gdal
@@ -79,7 +79,6 @@ setup(
         "Operating System :: MacOS :: MacOS X",
         "Operating System :: Microsoft :: Windows",
         "Operating System :: POSIX",
-        "Programming Language :: Python :: 2.7",
         "Programming Language :: Python :: 3",
         "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)",
     ],
