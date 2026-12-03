@@ -28,10 +28,6 @@ Classes:
 
 """
 
-# python 2 and 3 compatibility
-from __future__ import print_function
-from builtins import dict
-
 import os
 try:
     import numpy as np
