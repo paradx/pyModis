@@ -4,7 +4,7 @@ About pyModis
 Requirements
 ------------
 
-``pyModis`` requires **Python GDAL**, **Numpy**, **requests** and **future** packages.
+``pyModis`` requires **Python GDAL**, **Numpy** and **requests** packages.
 
 If you want to use the Graphical User Interface you have to
 install also **wxPython** library.
@@ -105,11 +105,11 @@ In this case, if you get the following error
 
 .. code-block:: none
 
-    TEST FAILED: /usr/local/lib/python2.7/site-packages/ does NOT support .pth files
+    TEST FAILED: /usr/local/lib/python3/site-packages/ does NOT support .pth files
 
 then you need to define the PYTHONPATH environmental variable ::
 
-    export PYTHONPATH=/usr/local/lib/python2.7/site-packages
+    export PYTHONPATH=/usr/local/lib/python3/site-packages
     python setup.py install --prefix=/usr/local
 
 and now re-run the installation command.
@@ -140,7 +140,6 @@ At this point select the following packages:
 * *gdal-python*
 * *python-numpy*
 * *python-requests*
-* *python-future*
 * *wxpython*
 
 OSGeo4W will install all the required dependencies.
@@ -151,7 +150,7 @@ section to install pyModis.
 Install on Windows without osgeo4w (old and not updated)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Another way to install ``pyModis`` on Windows is to install latest Python 2.7
+Another way to install ``pyModis`` on Windows is to install latest Python 3.14
 from http://python.org/download/
 
 Now you have to modify the "Path" environment variable using *powershell* running
@@ -160,7 +159,7 @@ Now you have to modify the "Path" environment variable using *powershell* runnin
 
   .. code-block:: none
 
-    [Environment]::SetEnvironmentVariable("Path", "$env:Path;C:\Python27\;C:\Python27\Scripts\", "User")
+    [Environment]::SetEnvironmentVariable("Path", "$env:Path;C:\Python314\;C:\Python314\Scripts\", "User")
 
 .. only:: latex
 

@@ -36,9 +36,6 @@ Functions:
 * :func:`str2date`
 
 """
-
-# python 2 and 3 compatibility
-from __future__ import print_function
 from builtins import dict
 
 from datetime import date
@@ -52,12 +49,7 @@ from ftplib import FTP
 import ftplib
 
 import requests
-# urllib in python 2 and 3
-try:
-    from future.standard_library import install_aliases
-    install_aliases()
-except ImportError:
-    raise ImportError("Future library not found, please install it")
+
 from urllib.request import urlopen
 import urllib.request
 import urllib.error
@@ -66,18 +58,7 @@ from html.parser import HTMLParser
 import re
 import netrc
 import warnings
-# urlparse in python 2 and 3
-try:
-    from urlparse import urlparse
-    URLPARSE = True
-except ImportError:
-    try:
-        from urllib.parse import urlparse
-        URLPARSE = True
-    except ImportError:
-        URLPARSE = False
-        warnings.warn('urlparse not found, it is not possible to use'
-                      ' netrc file', ImportError)
+from urlparse import urlparse
 global GDAL
 
 try:
