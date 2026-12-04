@@ -14,17 +14,18 @@ modis_quality = "scripts.modis_quality:main"
 
 [project]
 name = "pyModis"
-license = { text = "GNU General Public License v2 or later" }
-version = "2.4.1"
+license = "GPL-2.0-or-later" 
+version = "2.4.2"
 authors = [
     { name="Luca Delucchi", email="luca.delucchi@fmach.it" },
     { name="Ingmar Nitze" },
     { name="Xavier Corredor Llano" },
     { name="Martin Landa" },
     { name="Anton Petrov" },
+    { name="Linus Andrae" },
 ]
 maintainers = [
-    { name="Luca Delucchi", email="luca.delucchi@fmach.it" }
+    { name="Linus Andrae", email="landrae@iup.physik.uni-bremen.de" }
 ]
 description = "Python library for MODIS data"
 readme = "README.rst"
@@ -38,7 +39,6 @@ classifiers = [
     "Operating System :: Microsoft :: Windows",
     "Operating System :: POSIX",
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)",
 ]
 dependencies = [
     "numpy",
